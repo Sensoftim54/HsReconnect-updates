@@ -76,6 +76,7 @@
   <link rel="icon" type="image/png" sizes="256x256" href="/favicon.png">
   <link rel="apple-touch-icon" href="/favicon.png">
   <link rel="stylesheet" href="../styles.css?v=5">
+  <link rel="stylesheet" href="../guides.css?v=1">
 </head>
 <body>
   <header class="header">
@@ -120,6 +121,7 @@
           </a>
         </div>
         <p class="license-note">Reconnect works without a key or access to the licensing server.</p>
+        <div class="quick-links"><a href="#guides">Guides</a><a href="#trust">Permissions, game files and account risk</a></div>
       </div>
       <figure class="capture">
         <img src="../assets/hsreconnect-windows-1280.webp"
@@ -149,6 +151,7 @@
         <h2 id="install-title">Installation</h2>
         <p>Windows 10 or 11 with .NET Framework 4.7.2 or later.</p>
         <p>This version's animation module supports Hearthstone builds 37.0.2.256589 and 37.2.0.258741.</p>
+        <p><a href="/HsReconnect-updates/en/guides/windows-setup/#video">Watch the setup guide · 2:25</a></p>
       </div>
       <div>
         <ol class="steps">
@@ -162,6 +165,18 @@
           <p>SHA-256 <code>D10EF0559FB0C8F45FFE844F91DE51DCCF07AABF2AD4206B48E2913A747AA571</code></p>
         </details>
       </div>
+    </section>
+
+    <section class="library" id="guides" aria-labelledby="guides-title">
+      <h2 id="guides-title">Battlegrounds guides</h2>
+      <ol>
+          <li><a href="/HsReconnect-updates/en/guides/windows-setup/"><span aria-hidden="true">01</span><div>Install HsReconnect on Windows<small>Video and text · 2:25</small></div></a></li>
+          <li><a href="/HsReconnect-updates/en/guides/skip-combat/"><span aria-hidden="true">02</span><div>Skip combat playback</div></a></li>
+          <li><a href="/HsReconnect-updates/en/guides/reconnect-without-deck-tracker/"><span aria-hidden="true">03</span><div>Reconnect without Deck Tracker</div></a></li>
+          <li><a href="/HsReconnect-updates/en/guides/faster-card-animations/"><span aria-hidden="true">04</span><div>Card animations and Battlecries</div></a></li>
+          <li><a href="/HsReconnect-updates/en/guides/hearthstone-lag/"><span aria-hidden="true">05</span><div>Lag, low FPS or queued effects?</div></a></li>
+          <li><a href="/HsReconnect-updates/en/guides/more-time-to-recruit/"><span aria-hidden="true">06</span><div>Make the most of your turn</div></a></li>
+      </ol>
     </section>
 
     <section class="help" id="animations" aria-labelledby="help-title">
@@ -187,6 +202,21 @@
           <p>Open PowerShell in the folder where you saved the ZIP and run <code>Get-FileHash .\HsReconnect-portable-*.zip -Algorithm SHA256</code></p>
           <p>Compare the hash for your file with the ZIP checksum under Installation. If they differ, download the archive again. <a href="https://github.com/Sensoftim54/HsReconnect-updates">Official HsReconnect downloads on GitHub</a></p>
         </details>
+      </div>
+    </section>
+
+    <section class="help trust" id="trust" aria-labelledby="trust-title">
+      <div>
+        <h2 id="trust-title">Before you run the app</h2>
+        <p>HsReconnect is an independent app. The optional paid module changes a game file. Read Blizzard’s terms before using the app.</p>
+        <p><a href="https://www.blizzard.com/en-us/legal/08b946df-660a-40e4-a072-1fbde65173b1/blizzard-end-user-license-agreement">Blizzard’s terms</a> · <a href="https://github.com/Sensoftim54/HsReconnect-updates/releases">Releases and checksums</a></p>
+      </div>
+      <div class="questions">
+        <details><summary>What’s free?</summary><p>The Reconnect button is free. You can use it without a key, Telegram or an HDT plugin. Shorter recruit animations, 5× combat playback, the cards-per-turn counter and lobby ratings require a license.</p></details>
+        <details><summary>Why does Windows ask for administrator access?</summary><p>Windows requires elevated access to close Hearthstone’s game connection. HsReconnect identifies it using the game process and local logs. Your computer stays online. Only run a ZIP you trust and check its SHA-256 hash first.</p></details>
+        <details><summary>Which file changes, and how do I undo it?</summary><p>Reconnect works without the animation module. After activation, installing the module with animation modes enabled changes Assembly-CSharp.dll in the game folder. Close Hearthstone and choose Settings → Remove module and restore game file… to restore the original. If unavailable, use Scan and Repair in Battle.net.</p></details>
+        <details><summary>What data leaves my PC?</summary><p>The app checks GitHub for updates. A fresh installation without a key does not contact the licensing service. Activation sends the license key, a device identifier, a public key and proof of possession. Later checks validate the saved license. Lobby ratings use public Blizzard and BGrank listings. Player names are matched locally on your PC.</p></details>
+        <details><summary>Has anyone been banned during testing?</summary><p>Many players took part in our tests. None reported a ban to us. That experience cannot guarantee future safety. Blizzard restricts third-party software and unauthorized changes to its game client.</p></details>
       </div>
     </section>
   </main>

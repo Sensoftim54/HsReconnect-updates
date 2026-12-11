@@ -76,6 +76,7 @@
   <link rel="icon" type="image/png" sizes="256x256" href="/favicon.png">
   <link rel="apple-touch-icon" href="/favicon.png">
   <link rel="stylesheet" href="../styles.css?v=5">
+  <link rel="stylesheet" href="../guides.css?v=1">
 </head>
 <body>
   <header class="header">
@@ -120,6 +121,7 @@
           </a>
         </div>
         <p class="license-note">O Reconnect funciona sem chave ou acesso ao servidor de licenças.</p>
+        <div class="quick-links"><a href="#trust">Permissões, arquivos do jogo e riscos para a conta</a></div>
       </div>
       <figure class="capture">
         <img src="../assets/hsreconnect-windows-1280.webp"
@@ -187,6 +189,21 @@
           <p>Abra o PowerShell na pasta em que salvou o ZIP e execute <code>Get-FileHash .\HsReconnect-portable-*.zip -Algorithm SHA256</code></p>
           <p>Compare o hash do arquivo com a soma de verificação do ZIP na seção Instalação. Se forem diferentes, baixe o arquivo de novo. <a href="https://github.com/Sensoftim54/HsReconnect-updates">Versões oficiais do HsReconnect no GitHub</a></p>
         </details>
+      </div>
+    </section>
+
+    <section class="help trust" id="trust" aria-labelledby="trust-title">
+      <div>
+        <h2 id="trust-title">Antes de usar</h2>
+        <p>O HsReconnect é um aplicativo independente. O módulo pago opcional altera um arquivo do jogo. Leia os termos da Blizzard antes de usar.</p>
+        <p><a href="https://www.blizzard.com/en-us/legal/08b946df-660a-40e4-a072-1fbde65173b1/blizzard-end-user-license-agreement">Termos da Blizzard</a> · <a href="https://github.com/Sensoftim54/HsReconnect-updates/releases">Versões e somas de verificação</a></p>
+      </div>
+      <div class="questions">
+        <details><summary>O que é gratuito?</summary><p>O botão Reconnect é gratuito e dispensa chave, Telegram e plugin do Deck Tracker. As animações de recrutamento reduzidas, o combate em 5×, o contador de cartas e a classificação do lobby exigem uma licença.</p></details>
+        <details><summary>Por que preciso de permissões de administrador?</summary><p>O Windows exige permissões elevadas para encerrar a conexão da partida. O aplicativo identifica a conexão pelo processo do jogo e pelos registros locais. O computador continua conectado à internet. Confira a origem do ZIP e o hash SHA-256 antes de executar o programa.</p></details>
+        <details><summary>Que arquivo muda e como posso restaurá-lo?</summary><p>O botão Reconnect funciona sem o módulo. Após a ativação, a instalação do módulo com as animações habilitadas altera o arquivo Assembly-CSharp.dll na pasta do jogo. Feche o Hearthstone e escolha Configurações → Remover o módulo e restaurar o arquivo do jogo… Se a opção não estiver disponível, use Verificar e Reparar no Battle.net.</p></details>
+        <details><summary>Que dados saem do meu computador?</summary><p>O aplicativo consulta o GitHub para verificar atualizações. Uma instalação nova sem chave não contata o serviço de licenças. A ativação envia a chave da licença, um identificador do dispositivo, uma chave pública e uma prova de posse. Depois, o aplicativo verifica a licença salva. A classificação usa as tabelas públicas da Blizzard e do BGrank. Os nomes dos jogadores são comparados no próprio computador.</p></details>
+        <details><summary>Alguém relatou um banimento durante os testes?</summary><p>Muitos jogadores participaram dos testes e nenhum nos relatou um banimento. Isso não garante que sua conta esteja livre de riscos no futuro. A Blizzard restringe o uso de programas de terceiros e alterações não autorizadas no cliente do jogo.</p></details>
       </div>
     </section>
   </main>

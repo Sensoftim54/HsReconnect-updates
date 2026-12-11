@@ -76,6 +76,7 @@
   <link rel="icon" type="image/png" sizes="256x256" href="/favicon.png">
   <link rel="apple-touch-icon" href="/favicon.png">
   <link rel="stylesheet" href="../styles.css?v=5">
+  <link rel="stylesheet" href="../guides.css?v=1">
 </head>
 <body>
   <header class="header">
@@ -120,6 +121,7 @@
           </a>
         </div>
         <p class="license-note">使用 Reconnect 无需激活密钥，也无需访问许可证服务器。</p>
+        <div class="quick-links"><a href="#trust">权限、游戏文件和账号风险</a></div>
       </div>
       <figure class="capture">
         <img src="../assets/hsreconnect-windows-1280.webp"
@@ -187,6 +189,21 @@
           <p>在保存 ZIP 文件的文件夹中打开 PowerShell，运行以下命令。 <code>Get-FileHash .\HsReconnect-portable-*.zip -Algorithm SHA256</code></p>
           <p>将对应文件的哈希值与「安装」中的 ZIP 校验值进行比较。如果两者不一致，请重新下载。 <a href="https://github.com/Sensoftim54/HsReconnect-updates">在 GitHub 上查看 HsReconnect 官方版本</a></p>
         </details>
+      </div>
+    </section>
+
+    <section class="help trust" id="trust" aria-labelledby="trust-title">
+      <div>
+        <h2 id="trust-title">运行前须知</h2>
+        <p>HsReconnect 是独立应用。可选的付费模块会修改游戏文件。使用前请阅读暴雪的相关条款。</p>
+        <p><a href="https://www.blizzard.com/en-us/legal/08b946df-660a-40e4-a072-1fbde65173b1/blizzard-end-user-license-agreement">暴雪用户协议</a> · <a href="https://github.com/Sensoftim54/HsReconnect-updates/releases">版本和校验值</a></p>
+      </div>
+      <div class="questions">
+        <details><summary>哪些功能免费？</summary><p>Reconnect 按钮可免费使用，无需密钥、Telegram 或记牌器插件。简化招募动画、5 倍速战斗回放、出牌计数器和大厅评分需要许可证。</p></details>
+        <details><summary>为什么需要管理员权限？</summary><p>Windows 要求使用管理员权限才能断开本局游戏的连接。程序根据游戏进程和本地日志识别该连接，电脑仍然可以正常上网。运行前请确认 ZIP 文件来源可信，并核对 SHA-256 校验值。</p></details>
+        <details><summary>会修改哪个文件？如何恢复？</summary><p>单独使用 Reconnect 无需安装动画模块。激活后，如果启用了动画功能，安装模块时会修改游戏目录下的 Assembly-CSharp.dll。请关闭游戏，选择「设置」→「移除模块并还原游戏文件…」。如果无法恢复，请在战网客户端中扫描和修复游戏。</p></details>
+        <details><summary>程序会发送哪些数据？</summary><p>程序会访问 GitHub 检查更新。首次运行且没有密钥时，不会联系许可证服务器。激活时会发送许可证密钥、设备标识符、公钥及相应的持有证明，之后会验证已保存的许可证。大厅评分使用暴雪和 BGrank 的公开榜单，玩家名称仅在本机匹配。</p></details>
+        <details><summary>测试期间有玩家反馈被封号吗？</summary><p>许多玩家参加了我们的测试，期间没有人向我们报告账号被封的情况。这并不能保证将来没有风险。暴雪对第三方软件以及未经授权修改游戏客户端的行为有限制。</p></details>
       </div>
     </section>
   </main>

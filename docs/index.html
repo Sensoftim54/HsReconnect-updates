@@ -77,6 +77,7 @@
   <link rel="icon" type="image/png" sizes="256x256" href="/favicon.png">
   <link rel="apple-touch-icon" href="/favicon.png">
   <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="guides.css?v=1">
 </head>
 <body>
   <header class="header">
@@ -121,6 +122,7 @@
           </a>
         </div>
         <p class="license-note">Reconnect работает без ключа и доступа к серверу лицензирования.</p>
+        <div class="quick-links"><a href="#guides">Инструкции</a><a href="#trust">Права, файлы игры и риск для аккаунта</a></div>
       </div>
       <figure class="capture">
         <img src="assets/hsreconnect-windows-1280.webp"
@@ -150,6 +152,7 @@
         <h2 id="install-title">Установка</h2>
         <p>Windows 10 или 11 с .NET Framework 4.7.2 или новее.</p>
         <p>Сборки Hearthstone 37.0.2.256589 и 37.2.0.258741 поддерживают модуль анимаций этой версии.</p>
+        <p><a href="/HsReconnect-updates/guides/windows-setup/#video">Смотреть видеоинструкцию · 2:41</a></p>
       </div>
       <div>
         <ol class="steps">
@@ -163,6 +166,18 @@
           <p>SHA-256 <code>D10EF0559FB0C8F45FFE844F91DE51DCCF07AABF2AD4206B48E2913A747AA571</code></p>
         </details>
       </div>
+    </section>
+
+    <section class="library" id="guides" aria-labelledby="guides-title">
+      <h2 id="guides-title">Инструкции для «Полей сражений»</h2>
+      <ol>
+          <li><a href="/HsReconnect-updates/guides/windows-setup/"><span aria-hidden="true">01</span><div>Установка HsReconnect на Windows<small>Видео и текст · 2:41</small></div></a></li>
+          <li><a href="/HsReconnect-updates/guides/skip-combat/"><span aria-hidden="true">02</span><div>Как пропустить показ боя</div></a></li>
+          <li><a href="/HsReconnect-updates/guides/reconnect-without-deck-tracker/"><span aria-hidden="true">03</span><div>Реконнект без Deck Tracker</div></a></li>
+          <li><a href="/HsReconnect-updates/guides/faster-card-animations/"><span aria-hidden="true">04</span><div>Анимации карт и боевых кличей</div></a></li>
+          <li><a href="/HsReconnect-updates/guides/hearthstone-lag/"><span aria-hidden="true">05</span><div>Лаги, FPS или очередь эффектов</div></a></li>
+          <li><a href="/HsReconnect-updates/guides/more-time-to-recruit/"><span aria-hidden="true">06</span><div>Как сохранить время на ход</div></a></li>
+      </ol>
     </section>
 
     <section class="help" id="animations" aria-labelledby="help-title">
@@ -188,6 +203,21 @@
           <p>Открой PowerShell в папке со скачанным ZIP и выполни <code>Get-FileHash .\HsReconnect-portable-*.zip -Algorithm SHA256</code></p>
           <p>Сравни хеш своего файла с контрольной суммой ZIP в разделе «Установка». Если значения отличаются, скачай архив заново. <a href="https://github.com/Sensoftim54/HsReconnect-updates">Официальные сборки HsReconnect на GitHub</a></p>
         </details>
+      </div>
+    </section>
+
+    <section class="help trust" id="trust" aria-labelledby="trust-title">
+      <div>
+        <h2 id="trust-title">Перед запуском</h2>
+        <p>HsReconnect — независимое приложение. Платный модуль меняет файл игры. Ознакомься с условиями Blizzard до использования.</p>
+        <p><a href="https://www.blizzard.com/en-us/legal/08b946df-660a-40e4-a072-1fbde65173b1/blizzard-end-user-license-agreement">Условия Blizzard</a> · <a href="https://github.com/Sensoftim54/HsReconnect-updates/releases">Версии и контрольные суммы</a></p>
+      </div>
+      <div class="questions">
+        <details><summary>Что можно использовать без оплаты?</summary><p>Кнопка Reconnect бесплатна. Для неё не нужны ключ, Telegram или плагин Deck Tracker. Ускорение найма, показ боя ×5, спидометр и рейтинг лобби требуют ключа.</p></details>
+        <details><summary>Зачем права администратора?</summary><p>Windows требует повышенных прав, чтобы закрыть игровое соединение Hearthstone. Программа определяет его по процессу игры и локальным журналам. Отключать интернет на компьютере не нужно. Скачивай ZIP только из проверенного источника и сверяй его SHA-256.</p></details>
+        <details><summary>Какие файлы меняются и как всё вернуть?</summary><p>Для самого переподключения модуль анимаций не нужен. После активации при включённых режимах модуль изменяет Assembly-CSharp.dll в папке игры. Чтобы вернуть оригинал, закрой Hearthstone и выбери «Настройки» → «Удалить модуль и восстановить файл игры…». Если восстановление недоступно, запусти проверку и восстановление в Battle.net.</p></details>
+        <details><summary>Какие данные передаются?</summary><p>Программа проверяет обновления на GitHub. При первом запуске без ключа она не обращается к серверу лицензий. При активации передаются ключ, идентификатор устройства, открытый ключ и подтверждение владения им. Затем приложение проверяет сохранённую лицензию. Для рейтинга используются общедоступные таблицы Blizzard и BGrank. Сопоставление имён игроков выполняется на ПК.</p></details>
+        <details><summary>Были ли блокировки во время тестов?</summary><p>За время тестирования с участием многих игроков нам не сообщили ни об одной блокировке. Это опыт наших тестов. Гарантировать отсутствие санкций в будущем мы не можем. Blizzard ограничивает использование сторонних программ и несанкционированные изменения клиента.</p></details>
       </div>
     </section>
   </main>

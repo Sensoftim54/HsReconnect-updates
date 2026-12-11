@@ -1,0 +1,44 @@
+.quick-links {display:flex; flex-wrap:wrap; gap:.4rem 1rem; margin-top:.75rem; font-size:.94rem}
+.quick-links a {font-weight:620}
+.trust p + p {margin-top:1rem}
+.trust p a {font-size:.95rem}
+.trust p {overflow-wrap:anywhere}
+.library {margin:0; padding:2.7rem 0 3rem; border-top:1px solid var(--line); scroll-margin-top:1.1rem}
+.library h2 {font-size:clamp(1.55rem,3vw,2.05rem); margin:0 0 1.4rem; line-height:1.15; letter-spacing:-.03em}
+.library ol {list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.7rem 1.1rem}
+.library a {display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:1rem;min-height:4rem;height:100%;padding:1rem 1.25rem;background:var(--panel);border:1px solid var(--line);border-radius:.65rem;text-decoration:none;color:var(--text);font-weight:640;line-height:1.4}
+.library a:is(:hover,:focus-visible) {border-color:var(--mint);background:#173332}
+.library a span {color:var(--mint);font:500 .84rem ui-monospace,Consolas,monospace}
+.library a::after {content:'→';color:var(--mint);font-size:1.2rem}
+.library a small {display:block;color:var(--muted);font-size:.87rem;font-weight:450;margin-top:.2rem}
+.guide-head {max-width:930px;margin:0 auto;padding-top:clamp(2rem,5vw,4.1rem);padding-bottom:2rem}
+.guide-head h1 {font-size:clamp(2rem,4.4vw,3.45rem);max-width:30ch;line-height:1.08;letter-spacing:-.043em;overflow-wrap:anywhere;text-wrap:balance}
+.crumb {display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.3rem;color:var(--muted);font-size:.92rem}
+.guide-lead {max-width:69ch;color:#d1dedf;font-size:clamp(1.05rem,2vw,1.24rem);margin-top:1.25rem;line-height:1.58}
+.guide-grid {max-width:930px; margin:0 auto; display:grid;grid-template-columns:minmax(0,1fr) minmax(200px,234px);gap:3.4rem;align-items:start;padding-bottom:3.25rem}
+.guide-grid article {min-width:0}
+.guide-grid h2 {font-size:1.55rem;line-height:1.22;margin:0 0 .9rem;letter-spacing:-.022em;text-wrap:balance}
+.guide-grid article section {border-top:1px solid var(--line);padding:1.65rem 0}
+.guide-grid article section:last-of-type {padding-bottom:.8rem}
+.guide-grid article p, .video-block figcaption {color:#c3d3d4;line-height:1.68;overflow-wrap:anywhere}
+.guide-grid article p + p {margin-top:1rem}
+.guide-grid code {display:block;margin:1.25rem 0 0;background:#11282b;overflow-wrap:anywhere;padding:1rem 1.1rem;border:1px solid #294247;border-radius:.6rem;color:var(--mint)}
+.guide-grid figure {margin:1.4rem 0 .3rem}
+.guide-grid figure img {height:auto;max-width:100%;border-radius:7px;border:1px solid var(--line)}
+.guide-grid figcaption, .video-block figcaption {font-size:.92rem; color:var(--muted);margin-top:.65rem}
+.video-block {max-width:930px;margin:0 auto 2rem}
+.video-block video {background:#0a1519;display:block;aspect-ratio:16/9;width:100%;height:auto;border-radius:12px;border:1px solid #355659}
+.video-block figcaption {display:flex;justify-content:space-between;gap:.45rem 1rem;flex-wrap:wrap}
+.guide-grid aside {border-top:2px solid var(--mint);padding:1.25rem 0;position:sticky;top:1rem}
+.guide-grid aside h2 {font-size:1.02rem}
+.guide-grid aside a {display:block;line-height:1.42;padding:.6rem 0;font-size:.97rem}
+.guide-grid aside a + a {border-top:1px solid var(--line)}
+.guide-grid aside p {font-size:.93rem;color:var(--muted);margin-top:.65rem}
+.guide-grid aside a.primary {background:var(--mint);border-radius:.5rem;color:var(--ink);text-align:center;font-weight:680;padding:.8rem .5rem;margin-top:1.15rem}
+.guide-grid aside a.primary:hover {background:#b4f6e6}
+.guide-grid aside a.primary + a {border-top:none}
+.guide-grid .caution {padding:1.1rem 1.3rem;margin-top:1rem;border-left:.2rem solid #dbb577;background:#1d2424;border-radius:0 .5rem .5rem 0}
+.guide-grid .caution p {font-size:.97rem}
+@media(max-width:800px){.guide-grid {grid-template-columns:minmax(0,1fr);gap:1.6rem}.guide-grid aside{position:static}.guide-grid aside a.primary{max-width:22rem}}
+@media(max-width:640px){.library ol{grid-template-columns:1fr}.library a{padding:.95rem;gap:.75rem}.library{padding:2rem 0}.guide-head{padding-bottom:1.5rem}.guide-grid h2{font-size:1.32rem}.guide-head h1{font-size:clamp(1.8rem,7.3vw,2.25rem)}.guide-grid article section{padding:1.25rem 0}.guide-header .nav{gap:.85rem}.guide-header .nav a{padding:.45rem 0}.guide-grid .caution{padding:1rem}}
+@media(max-width:400px){.guide-header .nav .full{display:none}.guide-header .brand{gap:.32rem}.guide-header .nav{gap:.5rem}}

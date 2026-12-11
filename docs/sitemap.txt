@@ -2,3 +2,15 @@ https://sensoftim54.github.io/HsReconnect-updates/
 https://sensoftim54.github.io/HsReconnect-updates/en/
 https://sensoftim54.github.io/HsReconnect-updates/zh-hans/
 https://sensoftim54.github.io/HsReconnect-updates/pt-br/
+https://sensoftim54.github.io/HsReconnect-updates/guides/windows-setup/
+https://sensoftim54.github.io/HsReconnect-updates/guides/skip-combat/
+https://sensoftim54.github.io/HsReconnect-updates/guides/reconnect-without-deck-tracker/
+https://sensoftim54.github.io/HsReconnect-updates/guides/faster-card-animations/
+https://sensoftim54.github.io/HsReconnect-updates/guides/hearthstone-lag/
+https://sensoftim54.github.io/HsReconnect-updates/guides/more-time-to-recruit/
+https://sensoftim54.github.io/HsReconnect-updates/en/guides/windows-setup/
+https://sensoftim54.github.io/HsReconnect-updates/en/guides/skip-combat/
+https://sensoftim54.github.io/HsReconnect-updates/en/guides/reconnect-without-deck-tracker/
+https://sensoftim54.github.io/HsReconnect-updates/en/guides/faster-card-animations/
+https://sensoftim54.github.io/HsReconnect-updates/en/guides/hearthstone-lag/
+https://sensoftim54.github.io/HsReconnect-updates/en/guides/more-time-to-recruit/

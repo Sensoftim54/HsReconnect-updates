@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1317">
+  <title>How to install HsReconnect on Windows 10 or 11</title>
+  <meta name="description" content="Follow the video from downloading the ZIP to your first match. Learn how to check the file, find the tray icon and undo the optional module installation.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-video-preview:-1">
+  <link rel="canonical" href="https://sensoftim54.github.io/HsReconnect-updates/en/guides/windows-setup/">
+  <link rel="alternate" hreflang="ru" href="https://sensoftim54.github.io/HsReconnect-updates/guides/windows-setup/">
+  <link rel="alternate" hreflang="en" href="https://sensoftim54.github.io/HsReconnect-updates/en/guides/windows-setup/">
+  <link rel="alternate" hreflang="x-default" href="https://sensoftim54.github.io/HsReconnect-updates/en/guides/windows-setup/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="How to install HsReconnect on Windows 10 or 11">
+  <meta property="og:description" content="Follow the video from downloading the ZIP to your first match. Learn how to check the file, find the tray icon and undo the optional module installation.">
+  <meta property="og:site_name" content="HsReconnect">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://sensoftim54.github.io/HsReconnect-updates/assets/setup-en-0.9.32.jpg">
+  <meta property="og:url" content="https://sensoftim54.github.io/HsReconnect-updates/en/guides/windows-setup/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="256x256" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <link rel="stylesheet" href="/HsReconnect-updates/styles.css?v=5">
+  <link rel="stylesheet" href="/HsReconnect-updates/guides.css?v=1">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"HsReconnect","item":"https://sensoftim54.github.io/HsReconnect-updates/en/"},{"@type":"ListItem","position":2,"name":"Install HsReconnect on Windows","item":"https://sensoftim54.github.io/HsReconnect-updates/en/guides/windows-setup/"}]},{"@type":"TechArticle","headline":"How to install HsReconnect on Windows 10 or 11","description":"Follow the video from downloading the ZIP to your first match. Learn how to check the file, find the tray icon and undo the optional module installation.","inLanguage":"en","mainEntityOfPage":"https://sensoftim54.github.io/HsReconnect-updates/en/guides/windows-setup/","image":"https://sensoftim54.github.io/HsReconnect-updates/assets/setup-en-0.9.32.jpg","author":{"@type":"Organization","name":"HsReconnect","url":"https://sensoftim54.github.io/"}},{"@type":"VideoObject","name":"How to install HsReconnect on Windows 10 or 11","thumbnailUrl":["https://sensoftim54.github.io/HsReconnect-updates/assets/setup-en-0.9.32.jpg"],"description":"Follow the video from downloading the ZIP to your first match. Learn how to check the file, find the tray icon and undo the optional module installation.","uploadDate":"2026-12-11T00:00:00+03:00","duration":"PT2M25S","inLanguage":"en","contentUrl":"https://sensoftim54.github.io/HsReconnect-updates/assets/setup-en-0.9.32.mp4"}]}</script>
+</head>
+<body>
+  <header class="header guide-header"><div class="wrap header-inner">
+    <a class="brand" href="/HsReconnect-updates/en/"><img src="/HsReconnect-updates/assets/mark.png" width="36" height="36" alt="">HsReconnect</a>
+    <nav class="nav"><a class="full" href="/HsReconnect-updates/en/">Download for Windows</a><a lang="ru" hreflang="ru" href="/HsReconnect-updates/guides/windows-setup/">Русский</a></nav>
+  </div></header>
+  <main class="wrap">
+    <div class="guide-head">
+      <div class="crumb"><a href="/HsReconnect-updates/en/#guides">Guides</a><span aria-hidden="true">/</span> Hearthstone Battlegrounds</div>
+      <h1>How to install HsReconnect on Windows 10 or 11</h1>
+      <p class="guide-lead">Follow the video from downloading the ZIP to your first match. Learn how to check the file, find the tray icon and undo the optional module installation.</p>
+    </div>
+    <figure id="video" class="video-block">
+      <video controls playsinline preload="none" poster="/HsReconnect-updates/assets/setup-en-0.9.32.jpg" width="1280" height="720" aria-label="Video walkthrough">
+        <source src="/HsReconnect-updates/assets/setup-en-0.9.32.mp4" type="video/mp4" />
+        <track kind="captions" src="/HsReconnect-updates/assets/setup-en-0.9.32.vtt" srclang="en" label="English" />
+        <a href="/HsReconnect-updates/assets/setup-en-0.9.32.mp4">Video walkthrough</a>
+      </video>
+      <figcaption><span>2:25 · English narration and captions · Recorded with version 0.9.32</span><a href="/HsReconnect-updates/assets/setup-en-0.9.32.mp4">Open video (MP4)</a>
+        <span>The match shows the optional paid card counter. The Reconnect button itself is free.</span></figcaption>
+    </figure>
+    <div class="guide-grid">
+      <article>
+        <section><h2>Get the right download</h2>
+<p>Choose Download for Windows on the <a href="/HsReconnect-updates/en/">download page</a>. The ZIP is all you need for free reconnects. You can skip Telegram and the license screen. On <a href="https://github.com/Sensoftim54/HsReconnect-updates/releases">GitHub</a>, look under Assets for HsReconnect-portable followed by a version number. The Source code archives contain the update repository.</p>
+<p>Open PowerShell in your downloads folder and run the command below. If several versions are present, find the row for the file you just downloaded. Compare all 64 characters of the SHA-256 hash with the checksum for that version on the <a href="/HsReconnect-updates/en/">download page</a>. Stop if they differ.</p>
+<code>Get-FileHash .\HsReconnect-portable-*.zip -Algorithm SHA256</code>
+</section>
+<section><h2>Extract the whole folder</h2>
+<p>You need Windows 10 or 11 with .NET Framework 4.7.2 or later. Right-click the ZIP, select Extract All and open the HsReconnect folder. Keep the files together and run HsReconnect.exe from the extracted folder.</p>
+<p>The app requests administrator access to reset the game connection. Windows may show an unknown publisher warning. Decline the request if you do not trust the source.</p>
+</section>
+<section><h2>Find the icon by the clock</h2>
+<p>Use the arrow in the Windows notification area to show hidden icons. If the app needs the path to the game, right-click the icon and choose Settings → Select Hearthstone.exe… Pick the game executable rather than the Battle.net launcher.</p>
+<p>Open a match and bring Hearthstone to the foreground. Look for Reconnect near the bottom right. If you double-clicked the icon and opened the activation window, you can close it.</p>
+<figure><img src="/HsReconnect-updates/assets/en-tray.png" width="1632" height="620" alt="The Settings menu lets you select the game executable again." loading="lazy"><figcaption>The Settings menu lets you select the game executable again.</figcaption></figure>
+</section>
+<section><h2>Remove HsReconnect</h2>
+<p>If you installed the optional module, close the game and choose Settings → Remove module and restore game file… If that option is unavailable, use Scan and Repair for Hearthstone in Battle.net.</p>
+<p>Turn off automatic startup if you enabled it, then exit HsReconnect from the tray. You can now remove the extracted folder. Saved activation data lives separately in your Windows profile.</p>
+</section>
+        <div class="caution"><p>The paid module changes a game file. Review account risks and Blizzard’s terms before using the app. <a href="/HsReconnect-updates/en/#trust">Learn more</a> · <a href="https://www.blizzard.com/en-us/legal/08b946df-660a-40e4-a072-1fbde65173b1/blizzard-end-user-license-agreement">Blizzard’s terms</a></p></div>
+      </article>
+      <aside>
+        <h2>Related guides</h2>
+        <a href="/HsReconnect-updates/en/guides/skip-combat/">Skip combat playback</a>
+<a href="/HsReconnect-updates/en/guides/reconnect-without-deck-tracker/">Reconnect without Deck Tracker</a>
+<a href="/HsReconnect-updates/en/guides/faster-card-animations/">Card animations and Battlecries</a>
+<a href="/HsReconnect-updates/en/guides/hearthstone-lag/">Lag, low FPS or queued effects?</a>
+<a href="/HsReconnect-updates/en/guides/more-time-to-recruit/">Make the most of your turn</a>
+        <a class="primary" href="/HsReconnect-updates/en/">Download for Windows</a>
+        <a href="https://github.com/Sensoftim54/HsReconnect-updates/releases">GitHub Releases</a>
+        <p>Reconnect is free without a key. Faster animations are an optional paid feature.</p>
+      </aside>
+    </div>
+  </main>
+  <footer class="wrap footer"><a href="/HsReconnect-updates/en/">HsReconnect · Windows</a><a href="/HsReconnect-updates/en/#trust">Permissions, game files and account risk</a></footer>
+</body></html>
