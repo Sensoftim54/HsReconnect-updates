@@ -54,7 +54,8 @@ h1, h2, p, figure { margin: 0; }
 
 .platform { margin-bottom: 0.85rem; color: var(--mint); font-size: 0.93rem; font-weight: 650; }
 .hero h1 { font-size: clamp(2.45rem, 3.76vw, 3.55rem); font-weight: 760; letter-spacing: -0.051em; line-height: 1.06; }
-.hero h1 span { display: block; color: var(--mint); }
+.hero h1 span { display: block; margin-top: 0.24em; font-size: 0.69em; line-height: 1.12; letter-spacing: -0.035em; color: var(--mint); }
+:lang(zh-Hans) .hero h1 span { letter-spacing: 0; }
 .summary { max-width: 39ch; margin-top: 1.25rem; color: var(--muted); font-size: 1.08rem; }
 .downloads {
   display: grid;
@@ -96,8 +97,8 @@ h1, h2, p, figure { margin: 0; }
 .feature h2 { margin-bottom: 0.36rem; font-size: 1.12rem; font-weight: 720; }
 .feature p, .requirements p { color: var(--muted); }
 
-.installation { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.15fr); gap: 1.6rem 4rem; padding-block: 3rem 3.15rem; scroll-margin-top: 1rem; }
-.installation h2 { margin-bottom: 0.75rem; font-size: clamp(1.55rem, 3vw, 2.05rem); letter-spacing: -0.03em; line-height: 1.12; }
+.installation, .help { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.15fr); gap: 1.6rem 4rem; padding-block: 3rem 3.15rem; scroll-margin-top: 1rem; }
+.installation h2, .help h2 { margin-bottom: 0.75rem; font-size: clamp(1.55rem, 3vw, 2.05rem); letter-spacing: -0.03em; line-height: 1.12; }
 .requirements p + p { margin-top: 0.5rem; }
 .steps { margin: 0; padding-inline-start: 1.4rem; }
 .steps li { padding-inline-start: 0.3rem; }
@@ -109,13 +110,25 @@ code { font-size: 0.92em; }
 .checksum p { margin-top: 0.45rem; }
 .checksum code { overflow-wrap: anywhere; }
 
+.help { border-top: 1px solid var(--line); }
+.help h2 { text-wrap: balance; }
+.help p { color: var(--muted); }
+.questions details + details { border-top: 1px solid var(--line); }
+.questions summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; list-style: none; font-weight: 650; cursor: pointer; }
+.questions summary::-webkit-details-marker { display: none; }
+.questions summary::after { content: "+"; color: var(--mint); font-size: 1.45rem; line-height: 1; font-weight: 400; }
+.questions details[open] summary::after { content: "−"; }
+.questions summary:hover, .questions details[open] summary { color: var(--mint); }
+.questions details:first-child summary { padding-top: 0.25rem; }
+.questions p { padding: 0 1rem 1rem 0; }
+
 .footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.55rem 1.5rem; padding-block: 1rem 1.5rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.92rem; }
 
 @media (max-width: 920px) {
   .hero { grid-template-columns: minmax(0, 1fr); padding-top: 3rem; }
   .hero-copy { max-width: 42rem; }
   .capture { max-width: 44rem; }
-  .installation { gap: 1.5rem 2rem; }
+  .installation, .help { gap: 1.5rem 2rem; }
 }
 
 @media (max-width: 640px) {
@@ -129,8 +142,9 @@ code { font-size: 0.92em; }
   .hero h1 { font-size: clamp(2.25rem, 9vw, 3.2rem); }
   .summary { margin-top: 1rem; font-size: 1rem; }
   .downloads { margin-top: 1.2rem; }
-  .features, .installation { grid-template-columns: 1fr; }
-  .installation { padding-block: 2.25rem; }
+  .features, .installation, .help { grid-template-columns: 1fr; }
+  .installation, .help { padding-block: 2.25rem; }
+  .hero h1 span { font-size: clamp(1.38rem, 6.5vw, 2.15rem); }
 }
 
 @media (max-width: 360px) {
