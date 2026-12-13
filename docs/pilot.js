@@ -22,7 +22,8 @@
     if (!site) return;
     const canonical = (s) => s?.length === 22 && /^[A-Za-z0-9_-]{21}[AQgw]$/.test(s);
     let ref = read('invite');
-    if (page.searchParams.has('ref')) {
+    const incomingInvite = page.searchParams.has('ref');
+    if (incomingInvite) {
         const codes = page.searchParams.getAll('ref');
         ref = codes.length === 1 && canonical(codes[0]) ? codes[0] : null;
         if (flags.referrals === 'true') write('invite', ref);
@@ -78,13 +79,51 @@
     const endpoint = 'https://48-102-219-137.sslip.io/v1/metrics/';
     const allowed = ['youtube', 'kwtd', 'discord', 'creator', 'friend', 'organic', 'unknown'];
     const explicit = page.searchParams.get('source') ?? page.searchParams.get('utm_source');
+    // Language switches and guides may navigate without a query string. Before
+    // consent keep only a short-lived channel label in this tab, never a visit ID.
+    const ttl = 30 * 60 * 1000;
+    const pending = read('pendingSource');
+    const pendingUntil = Number(read('pendingUntil'));
+    const previous = pendingUntil > Date.now() && allowed.includes(pending) ? pending : 'unknown';
+    const forgetPending = () => {
+        write('pendingSource', null);
+        write('pendingUntil', null);
+    };
     let organic = false;
     try {
         organic = /(^|\.)(google\.(com|ru|de|com\.br)|yandex\.(ru|com)|bing\.com|baidu\.com)$/.test(
             new URL(document.referrer).hostname
         );
     } catch {}
-    const source = allowed.includes(explicit) ? explicit : invited ? 'friend' : organic ? 'organic' : 'unknown';
+    const resume = explicit === null && !incomingInvite && !organic && previous !== 'unknown';
+    let channel = allowed.includes(explicit) ? explicit : resume ? previous :
+        invited ? 'friend' : organic ? 'organic' : 'unknown';
+    const validUntil = resume ? pendingUntil : Date.now() + ttl;
+    if (channel !== 'unknown' && read('consent') !== '1') {
+        write('pendingSource', channel);
+        write('pendingUntil', String(validUntil));
+    } else forgetPending();
+    // Never propagate arbitrary tracking parameters, including on external links.
+    const decorated = [];
+    if (allowed.includes(explicit) && explicit !== 'unknown' && read('consent') !== '1') {
+        for (const a of document.querySelectorAll('a[hreflang]')) {
+            const url = new URL(a.href, location.href);
+            if (url.origin !== page.origin || !url.pathname.startsWith('/HsReconnect-updates/')) continue;
+            decorated.push([a, a.getAttribute('href')]);
+            url.search = '';
+            url.searchParams.set('source', explicit);
+            a.href = url.href;
+        }
+    }
+    const clearChannel = () => {
+        forgetPending();
+        for (const [a, original] of decorated) a.setAttribute('href', original);
+        if (page.searchParams.has('source') || page.searchParams.has('utm_source')) {
+            page.searchParams.delete('source');
+            page.searchParams.delete('utm_source');
+            history.replaceState(null, '', page.pathname + page.search + page.hash);
+        }
+    };
     const box = wrap(),
         details = add(box, 'details');
     add(details, 'summary', ['Добровольная аналитика', 'Optional analytics', '可选分析', 'Análise opcional'][i]);
@@ -133,10 +172,10 @@
         if (!active) return;
         try {
             const now = Date.now();
-            if (!read('visit') || now - Number(read('last')) >= 1800000) {
+            if (!read('visit') || now - Number(read('last')) >= ttl) {
                 write('visit', crypto.randomUUID());
                 write('secret', hex());
-                write('source', source);
+                write('source', now < validUntil ? channel : 'unknown');
             }
             write('last', String(now));
             if (!read('visit') || !read('secret')) return;
@@ -158,6 +197,8 @@
     }
     function stop() {
         active = false;
+        channel = 'unknown';
+        clearChannel();
         for (const k of ['consent', 'secret', 'visit', 'last', 'source']) write(k, null);
         out.textContent = '';
         render();
@@ -168,6 +209,7 @@
             add(buttons, 'button', ['Согласен', 'Allow', '同意', 'Permitir'][i], () => {
                 active = true;
                 write('consent', '1');
+                clearChannel();
                 render();
                 record('landing_view');
             });
