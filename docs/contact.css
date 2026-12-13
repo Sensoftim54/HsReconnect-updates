@@ -4,13 +4,20 @@
 .contact h2{font-size:clamp(1.5rem,2.7vw,2rem);letter-spacing:-.03em;line-height:1.15;margin:8px 0 12px}
 .contact p{color:var(--muted);max-width:59ch;margin:0;line-height:1.55}
 .channels{display:grid;gap:10px;min-width:0}
-.channels a{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:13px 19px;border-radius:13px;background:#12232e;border:1px solid #304552;font-weight:650;color:var(--text,#f5f8fa);text-decoration:none;overflow-wrap:anywhere}
+.channels :is(a,.address){display:flex;align-items:center;justify-content:space-between;gap:8px;padding:13px 19px;border-radius:13px;background:#12232e;border:1px solid #304552;font-weight:650;color:var(--text,#f5f8fa);text-decoration:none;overflow-wrap:anywhere}
 .channels small{display:block;font-size:.82rem;font-weight:500;color:var(--muted)}
 .channels a span:last-child{color:var(--mint);font-size:1.35rem}
-.channels a:is(:hover,:focus-visible){border-color:var(--mint);background:#173338}
+.channels :is(a,.address):is(:hover,:focus-visible){border-color:var(--mint);background:#173338}
 .nav .to-contact{color:var(--mint)}
 @media(max-width:960px){.home .nav{gap:9px}.home .locale a{padding-inline:6px}}
 @media(max-width:860px){.home .header-inner{justify-content:space-between}.home .nav .share span{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}.home .nav .share{padding:8px}.home .to-contact{margin-left:auto;font-size:.84rem}.home .locale{flex-basis:100%}}
 @media(max-width:720px){.contact{grid-template-columns:1fr;gap:20px}.guide-header .nav .full{display:none}}
-@media(max-width:420px){.guide-header .nav{gap:9px}.guide-header .nav a{font-size:.8rem}.guide-header .brand{font-size:.96rem;gap:5px}.guide-header .brand img{width:26px;height:26px}.channels a{padding:11px 14px}}
+@media(max-width:420px){.guide-header .nav{gap:9px}.guide-header .nav a{font-size:.8rem}.guide-header .brand{font-size:.96rem;gap:5px}.guide-header .brand img{width:26px;height:26px}.channels :is(a,.address){padding:11px 14px}}
 @media(max-width:365px){.home .header-inner{gap:4px}.home .to-contact{font-size:.77rem}.home .nav .share{padding:6px}.home .brand{font-size:.93rem}.home .brand img{width:26px;height:26px}.guide-header .header-inner{gap:5px}}
+
+.channels .address{width:100%;font:inherit;font-weight:650;text-align:left;line-height:1.55}
+.channels button.address{cursor:copy}
+.channels .address svg{color:var(--mint);flex:none}
+.channels .address.done small{color:var(--mint)}
+.channels .address:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+.channels .email-value{user-select:text}
