@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0b1317">
-  <title>HsReconnect для Windows — бесплатный реконнект в Hearthstone BG</title>
+  <title>HsReconnect для Windows | бесплатный реконнект в Hearthstone BG</title>
   <meta name="application-name" content="HsReconnect">
   <meta name="description" content="Скачай HsReconnect для Windows. Пропускай бой в Hearthstone Battlegrounds без ключа и Deck Tracker. С ключом можно ускорить анимации карт и смотреть бои на скорости ×5.">
   <meta name="keywords" content="HsReconnect, HS Reconnect, скачать HsReconnect, Hearthstone Battlegrounds, Поля сражений, реконнект ХС БГ, пропуск боя, ускорение анимаций карт, лаги в Хартстоуне, лаги в хартсоуне, лагает Hearthstone, долгие боевые кличи">
@@ -23,7 +23,7 @@
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:locale:alternate" content="zh_CN">
   <meta property="og:locale:alternate" content="pt_BR">
-  <meta property="og:title" content="HsReconnect для Windows — бесплатный реконнект в Hearthstone BG">
+  <meta property="og:title" content="HsReconnect для Windows | бесплатный реконнект в Hearthstone BG">
   <meta property="og:description" content="Скачай HsReconnect для Windows. Пропускай бой в Hearthstone Battlegrounds без ключа и Deck Tracker. С ключом можно ускорить анимации карт и смотреть бои на скорости ×5.">
   <meta property="og:url" content="https://sensoftim54.github.io/HsReconnect-updates/">
   <meta property="og:image" content="https://sensoftim54.github.io/HsReconnect-updates/assets/hsreconnect-windows-1280.webp">
@@ -38,7 +38,7 @@
     "@type": "WebPage",
     "@id": "https://sensoftim54.github.io/HsReconnect-updates/#page",
     "url": "https://sensoftim54.github.io/HsReconnect-updates/",
-    "name": "HsReconnect для Windows — бесплатный реконнект в Hearthstone BG",
+    "name": "HsReconnect для Windows | бесплатный реконнект в Hearthstone BG",
     "description": "Скачай HsReconnect для Windows. Пропускай бой в Hearthstone Battlegrounds без ключа и Deck Tracker. С ключом можно ускорить анимации карт и смотреть бои на скорости ×5.",
     "isPartOf": { "@id": "https://sensoftim54.github.io/#website" },
     "inLanguage": "ru",
@@ -78,8 +78,10 @@
   <link rel="apple-touch-icon" href="/favicon.png">
   <link rel="stylesheet" href="styles.css?v=5">
   <link rel="stylesheet" href="guides.css?v=1">
+  <link rel="stylesheet" href="/HsReconnect-updates/interface.css?v=13">
+  <script src="/HsReconnect-updates/interface.js?v=13" defer></script>
 </head>
-<body>
+<body class="product">
   <header class="header">
     <div class="wrap header-inner">
       <a class="brand" href="/" aria-label="HsReconnect, главная">
@@ -88,6 +90,7 @@
       </a>
       <nav class="nav" aria-label="Навигация">
         <a href="#install">Установка</a>
+        <button hidden type="button" class="share js-share"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0M22 5a3 3 0 1 1-6 0 3 3 0 1 1 6 0M22 19a3 3 0 1 1-6 0 3 3 0 1 1 6 0M8 11l8-5M8 13l8 5"/></svg><span>Поделиться</span></button>
         <details class="language">
           <summary aria-label="Язык сайта">RU</summary>
           <div>
@@ -106,7 +109,7 @@
       <div class="hero-copy">
         <p class="platform">Hearthstone Battlegrounds для Windows</p>
         <h1 id="hero-title">HsReconnect <span>Бесплатный реконнект</span></h1>
-        <p class="summary">Пропускай бой без перезапуска Hearthstone. С ключом можно ускорить розыгрыш карт в таверне и смотреть бои на скорости ×5.</p>
+        <p class="summary">Пропускай долгие бои в «Полях сражений» без перезапуска игры. Реконнект бесплатный, ключ и Deck Tracker не нужны.</p>
         <div class="downloads">
           <a class="button" href="https://raw.githubusercontent.com/Sensoftim54/HsReconnect-updates/main/HsReconnect-portable-0.9.33.zip">
             <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -121,27 +124,25 @@
             <span>Купить ключ<span class="bot-name">@HsReconnectBot</span></span>
           </a>
         </div>
-        <p class="license-note">Reconnect работает без ключа и доступа к серверу лицензирования.</p>
-        <div class="quick-links"><a href="#guides">Инструкции</a><a href="#trust">Права, файлы игры и риск для аккаунта</a></div>
+        <p class="license-note">С ключом можно смотреть бои на скорости ×5 и быстрее разыгрывать карты.</p>
+        <div class="quick-links"><a href="#guides">Все инструкции</a><a href="#trust">Права и файлы игры</a></div>
       </div>
       <figure class="capture">
-        <img src="assets/hsreconnect-windows-1280.webp"
-             srcset="assets/hsreconnect-windows-640.webp 640w, assets/hsreconnect-windows-1280.webp 1280w"
-             sizes="(max-width: 640px) 94vw, (max-width: 920px) 90vw, (max-width: 1280px) 52vw, 632px" width="1280" height="720" alt="HsReconnect в «Полях сражений». Кнопка Reconnect находится под счётчиком карт справа внизу.">
-        <figcaption>Матч в «Полях сражений» с HsReconnect</figcaption>
-      </figure>
+          <div class="screen"><a class="play" href="/HsReconnect-updates/guides/windows-setup/#video"><img src="/HsReconnect-updates/assets/hsreconnect-windows-1280.webp" srcset="/HsReconnect-updates/assets/hsreconnect-windows-640.webp 640w, /HsReconnect-updates/assets/hsreconnect-windows-1280.webp 1280w" sizes="(max-width:920px) 95vw, 655px" width="1280" height="720" alt="HsReconnect · Hearthstone Battlegrounds"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg><b>Смотреть гайд</b><time>2:23</time></span></a></div>
+          <figcaption><div class="chapters" hidden><button type="button" data-seek="60"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10a8 8 0 1 0-2 8M20 4v6h-6"/></svg><span>Реконнект</span></button><button type="button" data-seek="102"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5l9 7-9 7zM12 5l9 7-9 7z"/></svg><span>Бой ×5</span></button><button type="button" data-seek="110.5"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h9v14H5zM16 4l5 2-3 12M3 8H2v13h10"/></svg><span>Карты</span></button></div></figcaption>
+        </figure>
     </section>
 
     <section class="features" aria-label="Возможности HsReconnect">
-      <article class="feature">
+      <article class="feature"><div class="badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10a8 8 0 1 0-2 8M20 4v6h-6"/></svg>Бесплатно</div>
         <h2>Реконнект без ключа</h2>
         <p>Чтобы пропустить показ боя в «Полях сражений», нажми Reconnect в активном окне Hearthstone. Приложение переподключится к матчу.</p>
       </article>
-      <article class="feature">
+      <article class="feature"><div class="badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h9v14H5zM16 4l5 2-3 12M3 8H2v13h10"/></svg>С ключом</div>
         <h2>Ускорение анимаций карт</h2>
         <p>С ключом быстрее проигрываются анимации розыгрыша карт, боевых кличей и других эффектов в таверне.</p>
       </article>
-      <article class="feature">
+      <article class="feature"><div class="badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5l9 7-9 7zM12 5l9 7-9 7z"/></svg>С ключом</div>
         <h2>Бой ×5 и оверлеи</h2>
         <p>Ключ ускоряет анимации боя в 5 раз и открывает счётчик карт за ход и рейтинг лобби.</p>
       </article>
@@ -180,6 +181,7 @@
       </ol>
     </section>
 
+    <section class="duos" hidden><div><h2>Играете в дуо?</h2><p>Отправь напарнику ссылку на бесплатный реконнект для Windows.</p></div><button type="button" class="js-share"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0M22 5a3 3 0 1 1-6 0 3 3 0 1 1 6 0M22 19a3 3 0 1 1-6 0 3 3 0 1 1 6 0M8 11l8-5M8 13l8 5"/></svg><span>Скопировать ссылку</span></button></section>
     <section class="help" id="animations" aria-labelledby="help-title">
       <div>
         <h2 id="help-title">Лаги в Хартстоуне или долгие анимации?</h2>
@@ -209,7 +211,7 @@
     <section class="help trust" id="trust" aria-labelledby="trust-title">
       <div>
         <h2 id="trust-title">Перед запуском</h2>
-        <p>HsReconnect — независимое приложение. Платный модуль меняет файл игры. Ознакомься с условиями Blizzard до использования.</p>
+        <p>HsReconnect работает независимо от Blizzard. Платный модуль меняет файл игры. Ознакомься с условиями Blizzard до использования.</p>
         <p><a href="https://www.blizzard.com/en-us/legal/08b946df-660a-40e4-a072-1fbde65173b1/blizzard-end-user-license-agreement">Условия Blizzard</a> · <a href="https://github.com/Sensoftim54/HsReconnect-updates/releases">Версии и контрольные суммы</a></p>
       </div>
       <div class="questions">

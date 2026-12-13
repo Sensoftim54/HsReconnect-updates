@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0b1317">
-  <title>HsReconnect para Windows — Reconexão grátis no Hearthstone BG</title>
+  <title>HsReconnect para Windows | Reconexão grátis no Hearthstone BG</title>
   <meta name="application-name" content="HsReconnect">
   <meta name="description" content="Baixe o HsReconnect para Windows 10 e 11. Volte aos Campos de Batalha sem reiniciar o Hearthstone, sem chave e sem Deck Tracker. Com a chave, veja o combate em 5×.">
   <meta name="keywords" content="HsReconnect, HS Reconnect, baixar HsReconnect, Campos de Batalha do Hearthstone, Hearthstone Battlegrounds, lag no Hearthstone, animações lentas, reconexão grátis, pular combate, acelerar animações das cartas, Grito de Guerra">
@@ -22,7 +22,7 @@
   <meta property="og:locale:alternate" content="ru_RU">
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:locale:alternate" content="zh_CN">
-  <meta property="og:title" content="HsReconnect para Windows — Reconexão grátis no Hearthstone BG">
+  <meta property="og:title" content="HsReconnect para Windows | Reconexão grátis no Hearthstone BG">
   <meta property="og:description" content="Baixe o HsReconnect para Windows 10 e 11. Volte aos Campos de Batalha sem reiniciar o Hearthstone, sem chave e sem Deck Tracker. Com a chave, veja o combate em 5×.">
   <meta property="og:url" content="https://sensoftim54.github.io/HsReconnect-updates/pt-br/">
   <meta property="og:image" content="https://sensoftim54.github.io/HsReconnect-updates/assets/hsreconnect-windows-1280.webp">
@@ -37,7 +37,7 @@
     "@type": "WebPage",
     "@id": "https://sensoftim54.github.io/HsReconnect-updates/pt-br/#page",
     "url": "https://sensoftim54.github.io/HsReconnect-updates/pt-br/",
-    "name": "HsReconnect para Windows — Reconexão grátis no Hearthstone BG",
+    "name": "HsReconnect para Windows | Reconexão grátis no Hearthstone BG",
     "description": "Baixe o HsReconnect para Windows 10 e 11. Volte aos Campos de Batalha sem reiniciar o Hearthstone, sem chave e sem Deck Tracker. Com a chave, veja o combate em 5×.",
     "isPartOf": { "@id": "https://sensoftim54.github.io/#website" },
     "inLanguage": "pt-BR",
@@ -77,8 +77,10 @@
   <link rel="apple-touch-icon" href="/favicon.png">
   <link rel="stylesheet" href="../styles.css?v=5">
   <link rel="stylesheet" href="../guides.css?v=1">
+  <link rel="stylesheet" href="/HsReconnect-updates/interface.css?v=13">
+  <script src="/HsReconnect-updates/interface.js?v=13" defer></script>
 </head>
-<body>
+<body class="product">
   <header class="header">
     <div class="wrap header-inner">
       <a class="brand" href="/" aria-label="Página inicial do HsReconnect">
@@ -87,6 +89,7 @@
       </a>
       <nav class="nav" aria-label="Navegação">
         <a href="#install">Instalação</a>
+        <button hidden type="button" class="share js-share"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0M22 5a3 3 0 1 1-6 0 3 3 0 1 1 6 0M22 19a3 3 0 1 1-6 0 3 3 0 1 1 6 0M8 11l8-5M8 13l8 5"/></svg><span>Compartilhar</span></button>
         <details class="language">
           <summary aria-label="Idioma do site">PT</summary>
           <div>
@@ -105,7 +108,7 @@
       <div class="hero-copy">
         <p class="platform">Campos de Batalha do Hearthstone para Windows</p>
         <h1 id="hero-title">HsReconnect <span>Reconexão grátis</span></h1>
-        <p class="summary">Pule o combate sem reiniciar o Hearthstone. Com uma chave, acelere as animações das cartas na taverna e veja o combate em 5×.</p>
+        <p class="summary">Pule combates longos nos Campos de Batalha sem reiniciar o Hearthstone. A reconexão é grátis e dispensa chave e Deck Tracker.</p>
         <div class="downloads">
           <a class="button" href="https://raw.githubusercontent.com/Sensoftim54/HsReconnect-updates/main/HsReconnect-portable-0.9.33.zip">
             <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -120,27 +123,25 @@
             <span>Comprar uma chave<span class="bot-name">@HsReconnectBot</span></span>
           </a>
         </div>
-        <p class="license-note">O Reconnect funciona sem chave ou acesso ao servidor de licenças.</p>
-        <div class="quick-links"><a href="#trust">Permissões, arquivos do jogo e riscos para a conta</a></div>
+        <p class="license-note">Com uma chave, veja o combate em 5× e acelere as animações das cartas.</p>
+        <div class="quick-links"><a href="#trust">Permissões e arquivos</a></div>
       </div>
       <figure class="capture">
-        <img src="../assets/hsreconnect-windows-1280.webp"
-             srcset="../assets/hsreconnect-windows-640.webp 640w, ../assets/hsreconnect-windows-1280.webp 1280w"
-             sizes="(max-width: 640px) 94vw, (max-width: 920px) 90vw, (max-width: 1280px) 52vw, 632px" width="1280" height="720" alt="HsReconnect nos Campos de Batalha do Hearthstone. O botão Reconnect fica abaixo do contador de cartas, no canto inferior direito.">
-        <figcaption>Uma partida dos Campos de Batalha com o HsReconnect</figcaption>
-      </figure>
+          <div class="screen"><a class="play" href="/HsReconnect-updates/en/guides/windows-setup/#video"><img src="/HsReconnect-updates/assets/hsreconnect-windows-1280.webp" srcset="/HsReconnect-updates/assets/hsreconnect-windows-640.webp 640w, /HsReconnect-updates/assets/hsreconnect-windows-1280.webp 1280w" sizes="(max-width:920px) 95vw, 655px" width="1280" height="720" alt="HsReconnect · Hearthstone Battlegrounds"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg><b>Ver guia em inglês</b><time>2:24</time></span></a></div>
+          <figcaption><div class="chapters" hidden><button type="button" data-seek="60"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10a8 8 0 1 0-2 8M20 4v6h-6"/></svg><span>Reconexão</span></button><button type="button" data-seek="101.97"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5l9 7-9 7zM12 5l9 7-9 7z"/></svg><span>Combate 5×</span></button><button type="button" data-seek="110.5"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h9v14H5zM16 4l5 2-3 12M3 8H2v13h10"/></svg><span>Cartas</span></button></div></figcaption>
+        </figure>
     </section>
 
     <section class="features" aria-label="Recursos do HsReconnect">
-      <article class="feature">
+      <article class="feature"><div class="badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10a8 8 0 1 0-2 8M20 4v6h-6"/></svg>Grátis</div>
         <h2>Reconexão sem chave</h2>
         <p>Com a janela do Hearthstone em primeiro plano, clique em Reconnect durante o combate para voltar à partida e pular o restante da animação.</p>
       </article>
-      <article class="feature">
+      <article class="feature"><div class="badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h9v14H5zM16 4l5 2-3 12M3 8H2v13h10"/></svg>Com chave</div>
         <h2>Animações mais rápidas</h2>
         <p>A licença acelera as animações das cartas que você joga, dos Gritos de Guerra e de outros efeitos na taverna.</p>
       </article>
-      <article class="feature">
+      <article class="feature"><div class="badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5l9 7-9 7zM12 5l9 7-9 7z"/></svg>Com chave</div>
         <h2>Combate em 5× e painéis</h2>
         <p>Com a licença, você pode assistir ao combate em 5×, ver quantas cartas jogou no turno e consultar a classificação do lobby.</p>
       </article>
@@ -166,6 +167,7 @@
       </div>
     </section>
 
+    <section class="duos" hidden><div><h2>Joga em Duplas?</h2><p>Envie ao seu parceiro o link da reconexão grátis para Windows.</p></div><button type="button" class="js-share"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0M22 5a3 3 0 1 1-6 0 3 3 0 1 1 6 0M22 19a3 3 0 1 1-6 0 3 3 0 1 1 6 0M8 11l8-5M8 13l8 5"/></svg><span>Copiar link</span></button></section>
     <section class="help" id="animations" aria-labelledby="help-title">
       <div>
         <h2 id="help-title">Lag no Hearthstone ou animações lentas?</h2>
