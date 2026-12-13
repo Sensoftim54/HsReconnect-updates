@@ -1,6 +1,9 @@
 <!doctype html>
 <html lang="en">
 <head>
+<meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="/HsReconnect-updates/pilot.css">
+<script defer src="/HsReconnect-updates/pilot.js" data-referrals="true" data-metrics="true" data-window="30" data-hold="7"></script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
@@ -112,11 +115,11 @@
         <h1 id="hero-title">HsReconnect <span>Free reconnect</span></h1>
         <p class="summary">Skip long fights in Hearthstone Battlegrounds without restarting the game. Reconnect is free. No key or Deck Tracker needed.</p>
         <div class="downloads">
-          <a class="button" href="https://raw.githubusercontent.com/Sensoftim54/HsReconnect-updates/main/HsReconnect-portable-0.9.34.zip">
+          <a class="button" href="https://raw.githubusercontent.com/Sensoftim54/HsReconnect-updates/main/HsReconnect-portable-0.9.35.zip">
             <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>
             </svg>
-            <span>Download for Windows<span class="version">0.9.34 · ZIP, 539 KB</span></span>
+            <span>Download for Windows<span class="version">0.9.35 · ZIP, 551 KB</span></span>
           </a>
           <a class="button purchase" href="https://t.me/HsReconnectBot" aria-label="Buy a license key on Telegram from @HsReconnectBot">
             <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="currentColor">
@@ -165,7 +168,7 @@
         </ol>
         <details class="checksum">
           <summary>ZIP checksum</summary>
-          <p>SHA-256 <code>F39EB91EC1DDEA36BDDFDA3DAFE32CC4ED620FE333644745AAC1A49C3113E844</code></p>
+          <p>SHA-256 <code>DA2649CBEC8366C90AB4666B551A4E1A09A78686A8C99D99F9EBA1BFD9473279</code></p>
         </details>
       </div>
     </section>
@@ -216,10 +219,11 @@
         <p><a href="https://www.blizzard.com/en-us/legal/08b946df-660a-40e4-a072-1fbde65173b1/blizzard-end-user-license-agreement">Blizzard’s terms</a> · <a href="https://github.com/Sensoftim54/HsReconnect-updates/releases">Releases and checksums</a></p>
       </div>
       <div class="questions">
+        <details><summary>How can I invite a friend?</summary><p>Choose “Invite a friend” in the tray or bot. Your friend can try acceleration for 7 days. If they buy their first key within 30 days of accepting, you get 14 days after a 7-day hold unless refunded.</p></details>
         <details><summary>What’s free?</summary><p>The Reconnect button is free. You can use it without a key, Telegram or an HDT plugin. By default, Upgrade appears next to Reconnect. To hide it in the game, check “Settings” → “Hide Upgrade button”. Shorter recruit animations, 5× combat playback, the cards-per-turn counter and lobby ratings require a license.</p></details>
         <details><summary>Why does Windows ask for administrator access?</summary><p>Windows requires elevated access to close Hearthstone’s game connection. HsReconnect identifies it using the game process and local logs. Your computer stays online. Only run a ZIP you trust and check its SHA-256 hash first.</p></details>
         <details><summary>Which file changes, and how do I undo it?</summary><p>Reconnect works without the animation module. After activation, installing the module with animation modes enabled changes Assembly-CSharp.dll in the game folder. Close Hearthstone and choose Settings → Remove module and restore game file… to restore the original. If unavailable, use Scan and Repair in Battle.net.</p></details>
-        <details><summary>What data leaves my PC?</summary><p>The app checks GitHub for updates. A fresh installation without a key does not contact the licensing service. Activation sends the license key, a device identifier, a public key and proof of possession. Later checks validate the saved license. Lobby ratings use public Blizzard and BGrank listings. Player names are matched locally on your PC.</p></details>
+        <details><summary>What data leaves my PC?</summary><p>The app checks GitHub for updates. A fresh installation without a key does not contact the licensing service. Activation sends the license key, a device identifier, a public key and proof of possession. Later checks validate the saved license. Lobby ratings use public Blizzard and BGrank listings. Player names are matched locally on your PC. Optional analytics measures visits, clicks, launches and Reconnect outcomes only with your consent. You can delete your data before opting out.</p></details>
         <details><summary>Has anyone been banned during testing?</summary><p>Many players took part in our tests. None reported a ban to us. That experience cannot guarantee future safety. Blizzard restricts third-party software and unauthorized changes to its game client.</p></details>
       </div>
     </section>

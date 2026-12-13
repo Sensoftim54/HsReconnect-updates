@@ -1,6 +1,9 @@
 <!doctype html>
 <html lang="zh-Hans">
 <head>
+<meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="/HsReconnect-updates/pilot.css">
+<script defer src="/HsReconnect-updates/pilot.js" data-referrals="true" data-metrics="true" data-window="30" data-hold="7"></script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
@@ -112,11 +115,11 @@
         <h1 id="hero-title">HsReconnect <span>免费一键重连</span></h1>
         <p class="summary">无需重启《炉石传说》即可跳过漫长的战斗动画。重连免费，无需密钥或记牌器。</p>
         <div class="downloads">
-          <a class="button" href="https://raw.githubusercontent.com/Sensoftim54/HsReconnect-updates/main/HsReconnect-portable-0.9.34.zip">
+          <a class="button" href="https://raw.githubusercontent.com/Sensoftim54/HsReconnect-updates/main/HsReconnect-portable-0.9.35.zip">
             <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>
             </svg>
-            <span>下载 Windows 版<span class="version">0.9.34 · ZIP, 539 KB</span></span>
+            <span>下载 Windows 版<span class="version">0.9.35 · ZIP, 551 KB</span></span>
           </a>
           <a class="button purchase" href="https://t.me/HsReconnectBot" aria-label="在 Telegram 通过 @HsReconnectBot 购买密钥">
             <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="currentColor">
@@ -164,7 +167,7 @@
         </ol>
         <details class="checksum">
           <summary>ZIP 文件校验值</summary>
-          <p>SHA-256 <code>F39EB91EC1DDEA36BDDFDA3DAFE32CC4ED620FE333644745AAC1A49C3113E844</code></p>
+          <p>SHA-256 <code>DA2649CBEC8366C90AB4666B551A4E1A09A78686A8C99D99F9EBA1BFD9473279</code></p>
         </details>
       </div>
     </section>
@@ -203,10 +206,11 @@
         <p><a href="https://www.blizzard.com/en-us/legal/08b946df-660a-40e4-a072-1fbde65173b1/blizzard-end-user-license-agreement">暴雪用户协议</a> · <a href="https://github.com/Sensoftim54/HsReconnect-updates/releases">版本和校验值</a></p>
       </div>
       <div class="questions">
+        <details><summary>如何邀请好友？</summary><p>在托盘菜单或机器人中选择“邀请好友”。好友可试用 7 天。接受邀请后 30 天内首次购买密钥且 7 天内未退款，你将获得 14 天的加速使用权。</p></details>
         <details><summary>哪些功能免费？</summary><p>Reconnect 按钮可免费使用，无需密钥、Telegram 或记牌器插件。默认情况下，Upgrade 显示在 Reconnect 旁边。要在游戏中隐藏它，请在「设置」中勾选「隐藏 Upgrade 按钮」。简化招募动画、5 倍速战斗回放、出牌计数器和大厅评分需要许可证。</p></details>
         <details><summary>为什么需要管理员权限？</summary><p>Windows 要求使用管理员权限才能断开本局游戏的连接。程序根据游戏进程和本地日志识别该连接，电脑仍然可以正常上网。运行前请确认 ZIP 文件来源可信，并核对 SHA-256 校验值。</p></details>
         <details><summary>会修改哪个文件？如何恢复？</summary><p>单独使用 Reconnect 无需安装动画模块。激活后，如果启用了动画功能，安装模块时会修改游戏目录下的 Assembly-CSharp.dll。请关闭游戏，选择「设置」→「移除模块并还原游戏文件…」。如果无法恢复，请在战网客户端中扫描和修复游戏。</p></details>
-        <details><summary>程序会发送哪些数据？</summary><p>程序会访问 GitHub 检查更新。首次运行且没有密钥时，不会联系许可证服务器。激活时会发送许可证密钥、设备标识符、公钥及相应的持有证明，之后会验证已保存的许可证。大厅评分使用暴雪和 BGrank 的公开榜单，玩家名称仅在本机匹配。</p></details>
+        <details><summary>程序会发送哪些数据？</summary><p>程序会访问 GitHub 检查更新。首次运行且没有密钥时，不会联系许可证服务器。激活时会发送许可证密钥、设备标识符、公钥及相应的持有证明，之后会验证已保存的许可证。大厅评分使用暴雪和 BGrank 的公开榜单，玩家名称仅在本机匹配。 可选分析仅在你同意后记录访问、点击、启动和 Reconnect 结果。停用前可以删除数据。</p></details>
         <details><summary>测试期间有玩家反馈被封号吗？</summary><p>许多玩家参加了我们的测试，期间没有人向我们报告账号被封的情况。这并不能保证将来没有风险。暴雪对第三方软件以及未经授权修改游戏客户端的行为有限制。</p></details>
       </div>
     </section>

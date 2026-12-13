@@ -1,0 +1,46 @@
+.hs-pilot {
+    font:
+        normal 16px/1.5 system-ui,
+        sans-serif;
+    color: #eafff9;
+    background: #142c32;
+    border: 1px solid #49706b;
+    padding: 16px 20px;
+    margin: 20px auto;
+    border-radius: 18px;
+    max-width: 68rem;
+    overflow-wrap: anywhere;
+}
+.hs-pilot p {
+    margin: 6px 0 12px;
+    color: #daecea;
+    font-size: 15px;
+}
+.hs-pilot a,
+.hs-pilot button {
+    display: inline-block;
+    cursor: pointer;
+    margin: 4px 8px 4px 0;
+    padding: 8px 14px;
+    color: #132c29;
+    background: #8ce7cd;
+    font-weight: 600;
+    font-size: 15px;
+    border: 0;
+    border-radius: 12px;
+    text-decoration: none;
+}
+.hs-pilot button:last-of-type {
+    background: #d4e3ed;
+}
+.hs-pilot output {
+    display: block;
+    user-select: all;
+    color: #fff;
+    font-family: monospace;
+}
+.hs-pilot summary {
+    cursor: pointer;
+    color: #a5f4df;
+    font-weight: 600;
+}
