@@ -72,3 +72,13 @@ button,.button,.routes a,.feature,.library a{transition:background-color .18s,bo
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
 @media(max-width:355px){.button>span{display:block;flex:none;text-align:left}.version,.bot-name{text-align:left;white-space:nowrap}.button{justify-content:center}.button>span{min-width:160px}}
+.pc-transfer{display:none}
+@media(max-width:760px),(pointer:coarse) and (max-width:1024px){
+  .pc-transfer{display:block;margin:0 0 10px}
+  .pc-transfer button{display:flex;gap:10px;justify-content:center;align-items:center;width:100%;min-height:48px;border:1px solid #64dfce;border-radius:13px;background:#0f343a;color:#c0fff5;font:inherit;font-weight:700;padding:9px 10px}
+  .pc-transfer button:before{content:"";height:14px;width:11px;border:1.8px solid currentColor;border-radius:3px;box-shadow:-4px 4px #0f343a,-5px 5px currentColor;transform:translateY(-2px)}
+  .pc-transfer button:active{background:#12545a}
+  .pc-transfer [role=status]:not(:empty){padding:8px 4px 2px;color:#bbffef;font-size:.93rem;line-height:1.4}
+  .pc-transfer input{display:block;box-sizing:border-box;padding:9px;width:100%;background:#071e27;color:white;border:1px solid currentColor;border-radius:8px;font-size:16px}
+}
+@media(max-width:355px){.hero{padding-top:12px}.home .hero h1{font-size:1.8rem}.home .summary,.hero .summary{margin-block:10px;line-height:1.34}.home .header-inner{padding-block:8px}.pc-transfer button{min-height:44px}}

@@ -132,6 +132,49 @@ if (home) {
 if (i < 0) i = 1;
 const w = phrases[i];
 const page = base + paths[i];
+// Resolve the profile link with the same language preferences as the home page.
+// No identifying parameters or invite tokens are copied to another device.
+if (home && location.pathname === '/' && location.search === '?source=youtube' && !location.hash) {
+  location.replace(page + '?source=youtube');
+  return;
+}
+const downloads = qs('.downloads');
+if (downloads) {
+  const labels = [
+    ['Сохранить ссылку для ПК', 'Ссылка скопирована. Отправь её себе и открой на ПК.', 'Скопируй ссылку для ПК'],
+    ['Save link for PC', 'Link copied. Send it to yourself and open it on your PC.', 'Copy the link for your PC'],
+    ['保存电脑版链接', '链接已复制。发送给自己，然后在电脑上打开。', '复制电脑版链接'],
+    ['Salvar link para o PC', 'Link copiado. Envie para você e abra no PC.', 'Copie o link para o PC']
+  ][i];
+  const wrap = document.createElement('div');
+  wrap.className = 'pc-transfer';
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.textContent = labels[0];
+  const status = document.createElement('div');
+  status.setAttribute('role', 'status');
+  wrap.append(btn, status);
+  downloads.before(wrap);
+  btn.addEventListener('click', async () => {
+    const url = new URL(page, location.origin);
+    if (new URL(location.href).searchParams.get('source') === 'youtube') {
+      url.searchParams.set('source', 'youtube');
+    }
+    status.replaceChildren();
+    try {
+      await navigator.clipboard.writeText(url.href);
+      status.textContent = labels[1];
+    } catch {
+      const field = document.createElement('input');
+      field.readOnly = true;
+      field.value = url.href;
+      field.setAttribute('aria-label', labels[2]);
+      status.append(labels[2], field);
+      field.focus();
+      field.select();
+    }
+  });
+}
 const voice = i === 0 ? 'ru' : 'en';
 const guide = base + (i === 0 ? '' : 'en/') + 'guides/windows-setup/#video';
 all('nav a[hreflang]').forEach(a => {
